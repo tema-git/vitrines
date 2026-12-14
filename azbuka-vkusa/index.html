@@ -134,6 +134,12 @@ h1,h2{margin:0;font:inherit;pointer-events:none}
 }
 @media(max-height:500px) and (max-width:640px){.views span{display:none}.views svg{display:block}.sep{display:none}.top h2{max-width:calc(100% - 275px)}}
 @media(max-height:500px) and (min-width:701px){.gallery .top{justify-content:space-between}.gallery h2{max-width:calc(100% - 390px)}}
+@media(max-width:365px){
+ .gallery .dock{display:grid;grid-template-columns:minmax(0,1fr);gap:2px}
+ .gallery .tools{justify-self:stretch;border-top:1px solid #ffffff27;padding-top:2px}
+ .gallery .tools button{flex:1}
+ .gallery .reel{gap:7px}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head>
 <body>
